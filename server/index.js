@@ -131,10 +131,3 @@ app.post('/complete-multipart', async (req, res) => {
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => console.log(`Server listening on ${PORT}`));
-
-
-// AWS_ACCESS_KEY_ID=AKIATB4XBJ54HUUSOF6L
-// AWS_SECRET_ACCESS_KEY=REDACTED
-// AWS_REGION=us-east-1
-// BUCKET_NAME=candeiaeventvideoupload
-// PORT=3000
